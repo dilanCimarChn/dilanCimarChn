@@ -1,0 +1,46 @@
+# Genera assets/tablero.svg con scripts/tablero.py y lo publica en la rama
+# `output`, así en `main` solo quedan mis commits.
+
+name: tablero
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # 00:17 en La Paz
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/tablero.py, .github/workflows/tablero.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tablero
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tablero
+        run: python scripts/tablero.py dist/tablero.svg
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar en output
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,50 +1,18 @@
-<div align="center">
+<img src="./assets/teleferico.svg" width="100%" alt="Dilan Choque — backend, agentes con LLM y voz a texto. La Paz, Bolivia.">
 
-<img src="./assets/terminal.svg" width="100%" alt="dilan@lapaz:~$ whoami — Dilan Choque, backend and AI developer, La Paz, Bolivia">
+Hola, soy Dilan. Hago backend: APIs, webhooks, pagos e integraciones.
+Últimamente ando metido en agentes con LLM y en pasar audio a texto para cosas que se usan de verdad.
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2800&pause=900&color=4FFFB0&center=true&vCenter=true&width=520&lines=Backend+%26+AI+Developer;Python+%C2%B7+FastAPI+%C2%B7+Django;LLM+%26+speech+AI+integrations" alt="Backend & AI Developer · Python · FastAPI · Django · LLM & speech AI integrations">
-</a>
+Ingeniero de sistemas por la EMI, trabajo freelance desde La Paz. Si hay hackathon o algo de GDG La Paz, seguro estoy por ahí.
 
-</div>
+<img src="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/tablero.svg" width="100%" alt="Repos en los que trabajé últimamente">
 
-```text
-$ cat about.txt
-```
+<sub>El tablero de arriba se arma solo cada día con <a href="./scripts/tablero.py">un script</a> que lee mis repos.</sub>
 
-I build the backend side of things: APIs, webhooks, payments and the glue between systems that were never meant to talk.
-Lately most of my time goes into LLM agents and speech-to-text pipelines that have to work in production, not just in a demo.
-Systems engineer from EMI, freelancing from La Paz. You'll usually find me around GDG La Paz or at a hackathon.
+**Con qué trabajo:** Python (FastAPI, Django) · Node y TypeScript · React, Next, Angular · Flutter · PostgreSQL, MySQL · Docker, Nginx, Linux
 
-<p align="center">
-  <img src="./assets/flow.svg" width="100%" alt="What I build: APIs and webhooks → AI agents and speech → payments and integrations">
-</p>
-
-<p>
-  <a href="https://dilancimarchn.github.io"><img src="https://img.shields.io/badge/portfolio-dilancimarchn.github.io-4FFFB0?style=flat-square&labelColor=0F1520" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer"><img src="https://img.shields.io/badge/linkedin-dilan--cimar--choque--nina-4FFFB0?style=flat-square&labelColor=0F1520" alt="LinkedIn"></a>
-  <a href="mailto:dilancimarchn@gmail.com"><img src="https://img.shields.io/badge/email-dilancimarchn%40gmail.com-4FFFB0?style=flat-square&labelColor=0F1520" alt="Email"></a>
-</p>
-
-```text
-$ cat stack.conf
-```
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs,ts,react,nextjs,angular,flutter,postgres,mysql,docker,nginx,linux,git&theme=dark&perline=8" alt="Python, FastAPI, Django, Node.js, TypeScript, React, Next.js, Angular, Flutter, PostgreSQL, MySQL, Docker, Nginx, Linux, Git">
-</a>
-
-```text
-$ git log --stat --author=dilanCimarChn
-```
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/stats.svg" height="170" alt="GitHub stats">
-  <img src="https://streak-stats.demolab.com?user=dilanCimarChn&theme=dark&hide_border=true&background=060810&ring=4FFFB0&fire=4FFFB0&currStreakLabel=4FFFB0&sideNums=DDE6F0&currStreakNum=DDE6F0&sideLabels=526070&dates=526070&stroke=1A2540&date_format=M%20j%5B%2C%20Y%5D" height="170" alt="Contribution streak">
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/snake.svg">
-  <img src="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake">
-</picture>
+<samp>
+<a href="https://dilancimarchn.github.io">portafolio</a> ·
+<a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer">linkedin</a> ·
+<a href="mailto:dilancimarchn@gmail.com">dilancimarchn@gmail.com</a>
+</samp>
