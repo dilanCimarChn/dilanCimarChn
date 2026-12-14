@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-label="Fase 01, backend e integración: Python, Django, FastAPI, Node.js, APIs REST, webhooks, JWT. Fase 02, IA y producto: LLM, NLP, voz a texto, React, TypeScript, Angular, Flutter. Fase 03, en producción: Docker, Nginx, Firebase, MySQL, PostgreSQL, n8n, Make.">
+  <defs>
+    <path id="via" d="M30 20 H830"/>
+  </defs>
+
+  <rect width="860" height="196" rx="22" fill="#050505"/>
+  <rect x=".5" y=".5" width="859" height="195" rx="22" fill="none" stroke="#161817"/>
+
+  <!-- la línea que recorre las tres fases -->
+  <use href="#via" stroke="#262928" stroke-width="1"/>
+  <circle r="3" fill="#1ed28a">
+    <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#via"/></animateMotion>
+  </circle>
+
+  <g font-family="'Geist','Segoe UI',system-ui,sans-serif">
+    <g fill="#0c0d0d" stroke="#262928">
+      <rect x="30" y="40" width="252" height="130" rx="14"/>
+      <rect x="304" y="40" width="252" height="130" rx="14"/>
+      <rect x="578" y="40" width="252" height="130" rx="14"/>
+    </g>
+
+    <!-- borde que se enciende en cada tarjeta, en orden -->
+    <g fill="none" stroke="#1ed28a" stroke-width="1.2">
+      <rect x="30" y="40" width="252" height="130" rx="14" opacity="0"><animate attributeName="opacity" values="0;.7;0;0" keyTimes="0;.15;.33;1" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="304" y="40" width="252" height="130" rx="14" opacity="0"><animate attributeName="opacity" values="0;0;.7;0;0" keyTimes="0;.33;.48;.66;1" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="578" y="40" width="252" height="130" rx="14" opacity="0"><animate attributeName="opacity" values="0;0;.7;0" keyTimes="0;.66;.82;1" dur="6s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <g font-family="'Geist Mono',Consolas,Menlo,monospace" font-size="11" letter-spacing="1.5" fill="#1ed28a">
+      <text x="52" y="72">FASE 01 — NÚCLEO</text>
+      <text x="326" y="72">FASE 02 — EXPANSIÓN</text>
+      <text x="600" y="72">FASE 03 — INTEGRACIÓN</text>
+    </g>
+    <g font-family="'Bricolage Grotesque','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="700" fill="#eeeee9">
+      <text x="52" y="104">Backend e integración</text>
+      <text x="326" y="104">IA y producto</text>
+      <text x="600" y="104">En producción</text>
+    </g>
+    <g font-family="'Geist Mono',Consolas,Menlo,monospace" font-size="12" fill="#8b918e">
+      <text x="52" y="134">Python · Django · FastAPI</text>
+      <text x="52" y="154">Node.js · REST · webhooks</text>
+      <text x="326" y="134">LLM · NLP · voz a texto</text>
+      <text x="326" y="154">React · TypeScript · Flutter</text>
+      <text x="600" y="134">Docker · Nginx · Firebase</text>
+      <text x="600" y="154">PostgreSQL · MySQL · n8n</text>
+    </g>
+  </g>
+</svg>

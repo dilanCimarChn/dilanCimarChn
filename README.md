@@ -1,18 +1,15 @@
-<img src="./assets/teleferico.svg" width="100%" alt="Dilan Choque — backend, agentes con LLM y voz a texto. La Paz, Bolivia.">
+<img src="./assets/teleferico.svg" width="100%" alt="Dilan Choque — Ingeniero de Sistemas en La Paz, Bolivia. Full Stack, backend e IA.">
 
-Hola, soy Dilan. Hago backend: APIs, webhooks, pagos e integraciones.
-Últimamente ando metido en agentes con LLM y en pasar audio a texto para cosas que se usan de verdad.
+Soy ingeniero de sistemas por la EMI y desde 2025 trabajo como freelance desde La Paz.
+Lo mío es el backend y la integración: APIs REST, webhooks y conectar cosas como WhatsApp, calendarios, pagos y modelos de lenguaje.
+Cuando hace falta también armo el frontend, y lo repetitivo lo automatizo con n8n o Make.
 
-Ingeniero de sistemas por la EMI, trabajo freelance desde La Paz. Si hay hackathon o algo de GDG La Paz, seguro estoy por ahí.
+<img src="./assets/fases.svg" width="100%" alt="Backend e integración · IA y producto · En producción">
 
-<img src="https://raw.githubusercontent.com/dilanCimarChn/dilanCimarChn/output/tablero.svg" width="100%" alt="Repos en los que trabajé últimamente">
-
-<sub>El tablero de arriba se arma solo cada día con <a href="./scripts/tablero.py">un script</a> que lee mis repos.</sub>
-
-**Con qué trabajo:** Python (FastAPI, Django) · Node y TypeScript · React, Next, Angular · Flutter · PostgreSQL, MySQL · Docker, Nginx, Linux
+Fuera del código me encuentras en GDG La Paz, en el AWS Community Day Bolivia o con la gente de Stellar Élite Bolivia.
 
 <samp>
-<a href="https://dilancimarchn.github.io">portafolio</a> ·
-<a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer">linkedin</a> ·
+<a href="https://dilancimarchn.github.io">portafolio ↗</a> ·
+<a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer">linkedin ↗</a> ·
 <a href="mailto:dilancimarchn@gmail.com">dilancimarchn@gmail.com</a>
 </samp>
