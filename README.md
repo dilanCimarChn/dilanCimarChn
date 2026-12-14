@@ -1,8 +1,6 @@
 <a href="#"><img src="./assets/cabecera.svg" width="100%" alt="Dilan Choque — Ingeniero de Sistemas en La Paz, Bolivia. Full Stack, backend e IA."></a>
 
-Soy ingeniero de sistemas por la EMI y desde 2025 trabajo como freelance desde La Paz.
-Lo mío es el backend y la integración: APIs REST, webhooks y conectar cosas como WhatsApp, calendarios, pagos y modelos de lenguaje.
-Cuando hace falta también armo el frontend, y lo repetitivo lo automatizo con n8n o Make.
+<a href="#"><img src="./assets/sobre.svg" width="100%" alt="Ingeniero de Sistemas por la EMI. Desde 2025 desarrollo de forma independiente soluciones de backend e integración para clientes: APIs REST, webhooks y conexiones con WhatsApp, calendarios, pasarelas de pago y modelos de lenguaje. Complemento ese trabajo con interfaces en React y TypeScript y con la automatización de procesos en n8n y Make."></a>
 
 <a href="#"><img src="./assets/fases.svg" width="100%" alt="Backend e integración · IA y producto · En producción"></a>
 
