@@ -4,12 +4,12 @@
 
 <a href="#"><img src="./assets/fases.svg" width="100%" alt="Backend e integración · IA y producto · En producción"></a>
 
-Fuera del código me encuentras en GDG La Paz, en el AWS Community Day Bolivia o con la gente de Stellar Élite Bolivia.
+<a href="#"><img src="./assets/comunidad.svg" width="100%" alt="Fuera del código: GDG La Paz, AWS Community Day Bolivia (coordiné los laboratorios en 2026) y Stellar Élite Bolivia."></a>
 
 <a href="#"><img src="./assets/aguayo.svg" width="100%" alt=""></a>
 
-<samp>
-<a href="https://dilancimarchn.github.io">portafolio ↗</a> ·
-<a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer">linkedin ↗</a> ·
-<a href="mailto:dilancimarchn@gmail.com">dilancimarchn@gmail.com</a>
-</samp>
+<p align="center">
+  <a href="https://dilancimarchn.github.io"><img src="./assets/boleto-portafolio.svg" width="32%" alt="Portafolio: dilancimarchn.github.io"></a>
+  <a href="https://www.linkedin.com/in/dilan-cimar-choque-nina-developer"><img src="./assets/boleto-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="mailto:dilancimarchn@gmail.com"><img src="./assets/boleto-correo.svg" width="32%" alt="Correo: dilancimarchn@gmail.com"></a>
+</p>

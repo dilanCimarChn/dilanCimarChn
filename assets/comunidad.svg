@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214" role="img" aria-label="Fuera del código: GDG La Paz; AWS Community Day Bolivia, coordiné los laboratorios en 2026; Stellar Élite Bolivia, seleccionado entre 50 desarrolladores.">
+<defs>
+  <clipPath id="marco"><rect width="860" height="214" rx="22"/></clipPath>
+  <linearGradient id="via" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="710" y2="0"><stop offset="0" stop-color="#FF4F7B"/><stop offset=".5" stop-color="#FFB627"/><stop offset="1" stop-color="#2EC4B6"/></linearGradient>
+  <path id="cable" d="M150 100 H710"/>
+  <g id="cabina">
+    <line x1="0" y1="-12" x2="0" y2="-4" stroke="#FFF1E2" stroke-opacity=".7" stroke-width="1"/>
+    <rect x="-9" y="-4" width="18" height="13" rx="3.5" fill="#FFF1E2"/>
+    <rect x="-6" y="-1" width="12" height="5" rx="1" fill="#160C1F" opacity=".8"/>
+  </g>
+</defs>
+<g clip-path="url(#marco)">
+  <rect width="860" height="214" fill="#160C1F"/>
+  <text x="44" y="46" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" letter-spacing="2.2" fill="#FFB627">FUERA DEL CÓDIGO</text>
+  <line x1="182" y1="42" x2="820" y2="42" stroke="#FFF1E2" stroke-opacity=".14"/>
+  <line x1="60" y1="100" x2="800" y2="100" stroke="#FFF1E2" stroke-opacity=".12" stroke-dasharray="2 6"/>
+  <use href="#cable" stroke="url(#via)" stroke-width="3" stroke-linecap="round"/>
+  
+  <circle cx="150" cy="100" r="9" fill="none" stroke="#FF4F7B" stroke-width="2">
+    <animate attributeName="r" values="9;18;9" keyTimes="0;.5;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values=".9;0;.9" keyTimes="0;.5;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="150" cy="100" r="9" fill="#160C1F" stroke="#FF4F7B" stroke-width="3"/>
+  <circle cx="150" cy="100" r="3.5" fill="#FF4F7B"/>
+  <text x="150" y="146" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFF1E2">GDG La Paz</text>
+  <text x="150" y="168" text-anchor="middle" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#FFF1E2" fill-opacity=".55">comunidad Google Developers</text>
+  <circle cx="430" cy="100" r="9" fill="none" stroke="#FFB627" stroke-width="2">
+    <animate attributeName="r" values="9;18;9" keyTimes="0;.5;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values=".9;0;.9" keyTimes="0;.5;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="430" cy="100" r="9" fill="#160C1F" stroke="#FFB627" stroke-width="3"/>
+  <circle cx="430" cy="100" r="3.5" fill="#FFB627"/>
+  <text x="430" y="146" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFF1E2">AWS Community Day Bolivia</text>
+  <text x="430" y="168" text-anchor="middle" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#FFF1E2" fill-opacity=".55">coordiné los laboratorios · 2026</text>
+  <circle cx="710" cy="100" r="9" fill="none" stroke="#2EC4B6" stroke-width="2">
+    <animate attributeName="r" values="9;18;9" keyTimes="0;.5;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values=".9;0;.9" keyTimes="0;.5;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="710" cy="100" r="9" fill="#160C1F" stroke="#2EC4B6" stroke-width="3"/>
+  <circle cx="710" cy="100" r="3.5" fill="#2EC4B6"/>
+  <text x="710" y="146" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFF1E2">Stellar Élite Bolivia</text>
+  <text x="710" y="168" text-anchor="middle" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#FFF1E2" fill-opacity=".55">seleccionado entre 50 devs</text>
+  <use href="#cabina" y="-8">
+    <animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;.5;.5;1;1;.5;.5;0" keyTimes="0;.08;.22;.3;.44;.56;.7;.78;1" calcMode="linear"><mpath href="#cable"/></animateMotion>
+  </use>
+</g>
+</svg>
